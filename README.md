@@ -3,6 +3,11 @@
 Free, reusable workflows for small businesses and solo founders who want to
 follow up old leads without buying an enterprise automation platform.
 
+> **Prefer it inside your AI agent?** This toolkit is also available as a
+> ready-to-run agent skill on Agensi:
+> [Lead Reactivation: 3-Step Follow-Up Sequences](https://www.agensi.io/skills/lead-reactivation-3-step-follow-up-sequences)
+> — install it in Claude Code, Codex, Cursor and other agents.
+
 This is an early-stage open source project. It currently provides:
 
 - A small Python library that turns a CSV of dormant leads into a
